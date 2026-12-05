@@ -1,0 +1,25 @@
+.DS_Store
+Thumbs.db
+.env
+/node_modules/
+*.tsbuildinfo
+
+# React Router
+/.react-router/
+/build/
+/dist/
+
+# Cloudflare
+.mf
+.wrangler
+.dev.vars*
+worker-configuration.d.ts
+
+# Files to keep
+!.dev.vars.example
+!.env.example
+
+# Editor
+.vscode/settings.json
+*.swp
+
